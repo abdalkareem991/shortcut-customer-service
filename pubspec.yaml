@@ -1,0 +1,33 @@
+name: customer_quick_replies
+description: تطبيق الردود السريعة لموظفي خدمة العملاء.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.7.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  file_picker: ^10.3.10
+  google_fonts: ^6.3.2
+  provider: ^6.1.5+1
+  sqflite: ^2.4.2
+  path: ^1.9.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+dependency_overrides:
+  # Avoid a native-assets hook that fails when the Flutter SDK path contains spaces.
+  path_provider_foundation: 2.5.1
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/app_icon.png
